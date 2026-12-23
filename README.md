@@ -61,3 +61,6 @@ The scoreboard prints pass/fail digest counts at the end of the test.
 - Iterative (one-round-per-cycle) hardware architecture vs. fully combinational.
 - Writing an independent reference model for scoreboard checking.
 - Known-answer testing combined with constrained-random testing.
+
+## Test plan
+Known-answer tests for empty string and abc, then 50 constrained-random messages checked against an independent reference model in the scoreboard.
