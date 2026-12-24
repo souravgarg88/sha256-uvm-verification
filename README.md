@@ -64,3 +64,9 @@ The scoreboard prints pass/fail digest counts at the end of the test.
 
 ## Test plan
 Known-answer tests for empty string and abc, then 50 constrained-random messages checked against an independent reference model in the scoreboard.
+
+## Verification Features
+- Independent reference-model scoreboard, FIPS known-answer vectors (empty, "abc")
+- 50 constrained-random tests, SVA busy/done handshake checks
+- Functional coverage for block lengths and back-to-back hashing
+- Padding, message schedule and 64 compression rounds verified end to end
