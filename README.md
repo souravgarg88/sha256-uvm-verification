@@ -70,3 +70,6 @@ Known-answer tests for empty string and abc, then 50 constrained-random messages
 - 50 constrained-random tests, SVA busy/done handshake checks
 - Functional coverage for block lengths and back-to-back hashing
 - Padding, message schedule and 64 compression rounds verified end to end
+
+## Notes
+- Padding is done in the testbench (`pad_message()`), so the core takes one already-padded 512-bit block; messages up to 55 bytes fit in a single block.
